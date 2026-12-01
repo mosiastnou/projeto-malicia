@@ -1,0 +1,3 @@
+APP_NAME = 'Malicia Project'
+MAX_HEIGHT = 730
+MAX_WIDTH = 400
